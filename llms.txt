@@ -1,0 +1,9 @@
+# /Dental Nest/
+
+Canonical Origin: https://haseeb-demo.github.io/dental-nest
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dental-nest/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dental-nest/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dental-nest/robots.txt): Crawler rules and permissions.
